@@ -1,6 +1,6 @@
 module github.com/xiegeo/seed
 
-go 1.19
+go 1.25.0
 
 require (
 	github.com/cockroachdb/errors v1.9.0
@@ -12,12 +12,12 @@ require (
 	github.com/wk8/go-ordered-map/v2 v2.1.5
 	github.com/xiegeo/must v0.0.2-0.20221215091440-60fce374ce03
 	golang.org/x/exp v0.0.0-20221212164502-fae10dda9338
-	golang.org/x/text v0.5.0
+	golang.org/x/text v0.39.0
 )
 
 require (
 	github.com/bahlo/generic-list-go v0.2.0 // indirect
-	github.com/buger/jsonparser v1.1.1 // indirect
+	github.com/buger/jsonparser v1.1.2 // indirect
 	github.com/cockroachdb/redact v1.1.3 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/getsentry/sentry-go v0.12.0 // indirect
